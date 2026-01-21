@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PiP Studio</title>
+    <link rel="stylesheet" href="popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-wrapper">
+                <img src="../icons/icon128.png" alt="PiP Studio" class="logo-icon">
+                <div class="brand">
+                    <h1 class="brand-name">PiP Studio</h1>
+                    <p class="brand-tagline">Picture-in-Picture Pro</p>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="status-card">
+                <div class="status-header">
+                    <span class="status-label">Status</span>
+                    <div class="status-indicator">
+                        <span class="status-dot"></span>
+                        <span id="status-text" class="status-value">Ready</span>
+                    </div>
+                </div>
+                <div class="status-info">
+                    <div class="info-item">
+                        <span class="info-icon">🎬</span>
+                        <span class="info-text">Smart Video Detector</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-zone">
+                <button id="pip-btn" class="pip-button">
+                    <span class="button-icon">▶</span>
+                    <span class="button-text">Open PiP Window</span>
+                    <div class="button-glow"></div>
+                </button>
+            </div>
+
+            <div class="info-section">
+                <p id="log-message" class="info-message">
+                    <span class="message-icon">💡</span>
+                    Click the button to enable Picture-in-Picture mode
+                </p>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <span class="version">v1.0</span>
+                <span class="separator">•</span>
+                <span class="powered">Powered by Chrome</span>
+            </div>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
